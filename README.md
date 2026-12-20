@@ -30,7 +30,7 @@ codealpha_Artificial-Intelligence/
 - **Run:**
   ```bash
   python -m streamlit run "CodeAlpha_LanguageTranslationTool/Translation_app.py"
-  ```
+  ```python -m streamlit run "CodeAlpha_Music Generator\musicGenerator_app.py"
 - **Screenshot:**
 
   ![AI Language Translation Tool](CodeAlpha_LanguageTranslationTool/image.png)
@@ -74,3 +74,13 @@ codealpha_Artificial-Intelligence/
    ```bash
    python "python test_imports.py"
    ```
+
+---
+
+## ▶️ Quick Run Commands
+
+```powershell
+python -m streamlit run "CodeAlpha_LanguageTranslationTool\Translation_app.py"
+python -m streamlit run "CodeAlpha_FAQ Chatbot\Chatbot_app.py"
+python -m streamlit run "CodeAlpha_Music Generator\musicGenerator_app.py"
+```
