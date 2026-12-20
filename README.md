@@ -31,6 +31,9 @@ codealpha_Artificial-Intelligence/
   ```bash
   python -m streamlit run "CodeAlpha_LanguageTranslationTool/Translation_app.py"
   ```
+- **Screenshot:**
+
+  ![AI Language Translation Tool](CodeAlpha_LanguageTranslationTool/image.png)
 
 ### 2. 🤖 FAQ Chatbot (`CodeAlpha_FAQ Chatbot/Chatbot_app.py`)
 - **Features:** CodeAlpha internship Q&A with NLTK text preprocessing (tokenization, stopword removal, lemmatization), TF-IDF + cosine similarity matching, quick-suggestion sidebar, and match confidence display.
@@ -39,6 +42,9 @@ codealpha_Artificial-Intelligence/
   ```bash
   python -m streamlit run "CodeAlpha_FAQ Chatbot/Chatbot_app.py"
   ```
+- **Screenshot:**
+
+  ![CodeAlpha FAQ Assistant](CodeAlpha_FAQ%20Chatbot/image.png)
 
 ### 3. 🎵 Music Generator (`CodeAlpha_Music Generator/musicGenerator_app.py`)
 - **Features:** Melody generation using an LSTM neural network or music-theory scales, pitch visualization, and downloadable `.mid` (MIDI) export.
@@ -47,6 +53,9 @@ codealpha_Artificial-Intelligence/
   ```bash
   python -m streamlit run "CodeAlpha_Music Generator/musicGenerator_app.py"
   ```
+- **Screenshot:**
+
+  ![AI Music Generator](CodeAlpha_Music%20Generator/image.png)
 
 ---
 
