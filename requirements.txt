@@ -1,0 +1,9 @@
+requests
+gtts
+pygame
+nltk
+scikit-learn
+numpy
+tensorflow
+midiutil
+streamlit
