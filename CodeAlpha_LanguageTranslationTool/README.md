@@ -19,5 +19,5 @@ python -m streamlit run "CodeAlpha_LanguageTranslationTool\Translation_app.py"
 
 ## 📸 Screenshot
 <p align="center">
-  <img src="image.png" width="650" alt="AI Language Translation Tool" />
+  <img src="image.png" width="550" alt="AI Language Translation Tool" />
 </p>

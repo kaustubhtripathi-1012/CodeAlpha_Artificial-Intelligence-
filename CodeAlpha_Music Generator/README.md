@@ -22,5 +22,5 @@ python -m streamlit run "CodeAlpha_Music Generator\musicGenerator_app.py"
 
 ## 📸 Screenshot
 <p align="center">
-  <img src="image.png" width="650" alt="AI Music Generator" />
+  <img src="image.png" width="550" alt="AI Music Generator" />
 </p>
