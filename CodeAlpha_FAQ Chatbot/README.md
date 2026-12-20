@@ -20,5 +20,5 @@ python -m streamlit run "CodeAlpha_FAQ Chatbot\Chatbot_app.py"
 
 ## 📸 Screenshot
 <p align="center">
-  <img src="image.png" width="550" alt="CodeAlpha FAQ Assistant" />
+  <img src="image.png" width="600" alt="CodeAlpha FAQ Assistant" />
 </p>
