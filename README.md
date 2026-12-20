@@ -39,7 +39,7 @@ codealpha_Artificial-Intelligence/
   ```
 
 <p align="center">
-  <img src="CodeAlpha_LanguageTranslationTool/image.png" width="650" alt="AI Language Translation Tool" />
+  <img src="CodeAlpha_LanguageTranslationTool/image.png" width="550" alt="AI Language Translation Tool" />
 </p>
 
 ---
@@ -55,7 +55,7 @@ codealpha_Artificial-Intelligence/
   ```
 
 <p align="center">
-  <img src="CodeAlpha_FAQ%20Chatbot/image.png" width="650" alt="CodeAlpha FAQ Assistant" />
+  <img src="CodeAlpha_FAQ%20Chatbot/image.png" width="550" alt="CodeAlpha FAQ Assistant" />
 </p>
 
 ---
@@ -71,7 +71,7 @@ codealpha_Artificial-Intelligence/
   ```
 
 <p align="center">
-  <img src="CodeAlpha_Music%20Generator/image.png" width="650" alt="AI Music Generator" />
+  <img src="CodeAlpha_Music%20Generator/image.png" width="550" alt="AI Music Generator" />
 </p>
 
 ---
