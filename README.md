@@ -102,8 +102,3 @@ python -m streamlit run "CodeAlpha_FAQ Chatbot\Chatbot_app.py"
 python -m streamlit run "CodeAlpha_Music Generator\musicGenerator_app.py"
 ```
 
----
-
-## 📞 CodeAlpha Contact
-- **Website:** [www.codealpha.tech](https://www.codealpha.tech)
-- **Email:** services@codealpha.tech
